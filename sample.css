@@ -1,0 +1,4 @@
+#header { color: #333; }
+.btn { background: #12345; border-color: #0f0f; }
+.warn { color: rgb(300, 20, 20); }
+.ok { color: #ggg; outline: 1px solid #1e90ffcc; }
